@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shifumi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/js/script.js" defer></script>
+  </head>
+  <body>
+    <header></header>
+
+    <main>
+      <section class="welcome active">
+        <p class="subtitle">Bienvenue sur</p>
+        <h1>Shifumi</h1>
+        <p class="description">Entre ton nom pour commencer une partie.</p>
+
+        <form>
+          <fieldset>
+            <label for="name">Ton pseudo</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Ex : Alex"
+              maxlength="10"
+              required
+            />
+          </fieldset>
+
+          <fieldset>
+            <label for="profil">Choisissez une photo de profil :</label>
+
+            <div class="avatars-list">
+              <img src="./assets/img/profil1.svg" alt="Avatar google" />
+              <img src="./assets/img/profil2.svg" alt="Avatar microsoft" />
+              <img src="./assets/img/profil3.svg" alt="Avatar meta" />
+            </div>
+
+            <select name="profil" id="profil" required>
+              <option value="profil1">Avatar Google</option>
+              <option value="profil2">Avatar Microsoft</option>
+              <option value="profil3">Avatar Meta</option>
+            </select>
+          </fieldset>
+
+          <button type="submit">Commencer à jouer</button>
+        </form>
+      </section>
+
+      <section class="game">
+        <p class="username"></p>
+
+        <p class="description">Choisis Rust, JavaScript ou C.</p>
+
+        <div class="score">
+          <p class="score-label">Score</p>
+          <div class="score-content">
+            <p class="score-text">Vous</p>
+            <p class="score-value">0 - 0</p>
+            <p class="score-text">IA</p>
+          </div>
+        </div>
+
+        <div class="choices">
+          <button type="button" id="rust">
+            <span><img src="./assets/img/rust.png" alt="Rust" /></span>
+            Rust
+          </button>
+
+          <button type="button" id="javascript">
+            <span
+              ><img src="./assets/img/javascript.png" alt="JavaScript"
+            /></span>
+            JavaScript
+          </button>
+
+          <button type="button" id="c">
+            <span><img src="./assets/img/c-plusplus.png" alt="C" /></span>
+            C
+          </button>
+        </div>
+
+        <div class="results">
+          <p class="draw">Égalité</p>
+          <p class="victory">Victoire</p>
+          <p class="loose">Défaite</p>
+        </div>
+        <p class="ia-result"></p>
+      </section>
+
+      <section class="victoire">
+        <h2>Victoire !</h2>
+        <p class="description">Tu as atteint 10 points en premier.</p>
+        <a href="index.html" class="replay">Rejouer une partie</a>
+      </section>
+
+      <section class="defaite">
+        <h2>Défaite...</h2>
+        <p class="description">Le bot a atteint 10 points en premier.</p>
+        <a href="index.html" class="replay">Réessayer</a>
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>
